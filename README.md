@@ -1,70 +1,121 @@
-# Getting Started with Create React App
+# Task 014 - React Hooks (useContext, useEffect, useRef)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Overview
 
-## Available Scripts
+This project demonstrates the usage of React Hooks including:
 
-In the project directory, you can run:
+* useContext
+* useEffect
+* useRef
+* useState
 
-### `npm start`
+The application simulates a simple Patient Management Dashboard where patient information is shared globally, data is fetched from an API, and symptoms can be tracked dynamically.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Features
 
-### `npm test`
+### 1. useContext
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* Created a PatientContext
+* Shared patient data globally
+* Displayed patient details in Navbar and Dashboard
+* Avoided prop drilling
 
-### `npm run build`
+### 2. useEffect
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+* Fetched patient data from an external API
+* Used Axios for API requests
+* Loaded data when the component mounts
+* Displayed fetched patient information
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 3. useRef
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+* Auto-focused input field on page load
+* Retrieved input values using references
+* Cleared input fields after submission
+* Managed DOM elements directly
 
-### `npm run eject`
+### 4. useState
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+* Stored and displayed symptom data
+* Updated UI dynamically when symptoms are added
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 5. useRef vs useState Comparison
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+* Observed component re-render behavior
+* Compared state updates with ref updates
+* Demonstrated performance differences
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## Project Structure
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```text
+src
+│
+├── context
+│   └── PatientContext.js
+│
+├── components
+│   ├── Navbar.js
+│   ├── Dashboard.js
+│   ├── PatientList.js
+│   ├── SymptomTracker.js
+│   └── RefVsState.js
+│
+├── App.js
+├── App.css
+└── index.js
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## Technologies Used
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+* React JS
+* JavaScript (ES6+)
+* Axios
+* HTML5
+* CSS3
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Installation
 
-### Making a Progressive Web App
+Clone the repository:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+git clone <repository-url>
+```
 
-### Advanced Configuration
+Navigate to the project folder:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+cd task_014
+```
 
-### Deployment
+Install dependencies:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+npm install
+```
 
-### `npm run build` fails to minify
+Start the development server:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+npm start
+```
+
+---
+
+## Learning Outcomes
+
+By completing this project, I learned:
+
+* Managing global state using Context API
+* Performing API calls using useEffect
+* Using Axios for data fetching
+* Accessing DOM elements using useRef
+* Understanding component re-rendering behavior
+* Building reusable React components
